@@ -1,0 +1,26 @@
+Promt Engineering VS Context Engineering.
+
+🧠 Prompt Engineering
+
+It’s about how you ask the AI a question or give it instructions.
+
+You carefully design the prompt (the input text) so the AI gives you the best possible answer.
+
+Example: Writing a good prompt like “Summarize this article in 3 bullet points for a 10-year-old.”
+
+👉 It’s like asking smartly.
+
+🧩 Context Engineering
+
+It’s about what information you give the AI before asking your question.
+You set up a background or context — facts, examples, or constraints — so the AI understands the situation better.
+
+Example: Before asking the AI to write a company email, you provide your company’s tone guide and recent product updates.
+
+👉 It’s like setting the stage before you ask.
+
+In short:
+
+Prompt engineering = how you ask.
+
+Context engineering = what you tell the AI before you ask.

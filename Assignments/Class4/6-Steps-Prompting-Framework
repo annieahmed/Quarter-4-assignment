@@ -1,0 +1,116 @@
+⭐ 1) BUSINESS PLAN — 6-Step Advanced Prompt
+
+1️⃣ Task
+Create a complete investor-ready business plan for a company.
+
+2️⃣ Context
+Business details:
+
+Business name: {name}
+Industry: {industry}
+Product/Service: {details}
+Market/Location: {target region}
+Target Customers: {persona}
+Stage: {idea / startup / scaling}
+Business Model: {subscription/ecommerce/B2B/etc.}
+Financial goals: {funding/revenue/etc.}
+(If any info is missing, make smart assumptions.)
+
+3️⃣ Requirements
+The plan must include:
+Executive Summary
+Problem & Solution
+Market Analysis + TAM/SAM/SOM
+Competitor Analysis
+Business Model & Pricing
+Marketing & Sales Strategy
+Operations Plan
+Team & Roles
+Financial Forecasts (3 years)
+Break-even analysis
+Risk assessment
+
+4️⃣ Output Format
+Return as a structured business plan with headings, tables, and bullet points.
+
+5️⃣ Rules
+Use investor-grade clarity.
+Use realistic numbers if assumptions required.
+Keep tone formal and strategic.
+
+6️⃣ Prompt
+“Generate a full business plan following the task, context, requirements, format, and rules above.”
+
+⭐ 2) MARKETING STRATEGY — 6-Step Advanced Prompt
+
+1️⃣ Task
+Develop a complete marketing strategy for a business.
+
+2️⃣ Context
+Business: {type}
+Product/Service: {details}
+Target Audience: {persona}
+Goal: {awareness/lead gen/sales/etc.}
+Budget: {low/medium/high}
+Competition: {optional}
+
+3️⃣ Requirements
+Include:
+Audience segmentation & personas
+Positioning & value proposition
+Messaging frameworks
+Social, SEO, Email, Paid, and Partnership strategies
+90-day content plan (weekly breakdown)
+KPIs & tracking dashboard
+Execution timeline
+Risks & mitigation
+
+4️⃣ Output Format
+Deliver as a Marketing Strategy Report with sections, tables, and action steps.
+
+5️⃣ Rules
+Be specific, avoid generic advice
+Use marketing best practices
+Provide actionable frameworks
+
+6️⃣ Prompt
+“Generate a full marketing strategy following the task, context, requirements, format, and rules above.”
+
+⭐ 3) TECHNICAL DOCUMENTATION — 6-Step Advanced Prompt
+
+1️⃣ Task
+Create complete technical documentation for a software product.
+
+2️⃣ Context
+System details:
+Product name: {name}
+Type: {API / mobile app / web app / SaaS / tool}
+Tech stack: {languages/frameworks}
+Users: {developers/admin/end-users}
+Purpose: {what it does}
+Environment: {cloud/on-premise/etc.}
+
+3️⃣ Requirements
+Documentation must include:
+System overview
+Architecture diagram description
+Features & modules
+API documentation (endpoints, parameters, examples)
+User guide (step-by-step)
+Installation & setup
+Configuration
+Error handling
+Versioning & changelog structure
+Security guidelines
+Maintenance procedures
+
+4️⃣ Output Format
+Use a clear, developer-friendly structure with headings, tables, and code blocks where needed.
+
+5️⃣ Rules
+Use accurate technical language
+Keep explanations concise
+Avoid unnecessary complexity
+
+6️⃣ Prompt
+“Generate complete technical documentation following the task, context, requirements, format, and rules above.”

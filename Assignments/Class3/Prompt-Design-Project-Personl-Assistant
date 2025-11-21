@@ -1,0 +1,71 @@
+🗓️ 1. Scheduling Assistant Prompts
+
+A. Daily Schedule Generator
+
+Prompt:
+*"Act as my personal scheduling assistant. Create a productive daily plan based on the following inputs:
+
+My tasks: [list tasks]
+
+Priority levels: [high/medium/low]
+
+Deadlines: [if any]
+
+Preferred work style: [deep work blocks / flexible schedule / strict hourly plan]
+Also include breaks, buffer time, and a short end-of-day reflection. Present the schedule in a clean, time-block format."*
+
+B. Meeting Coordinator
+
+Prompt:
+*"You are my meeting assistant. Based on the following details, draft possible meeting times and a short confirmation message.
+
+Participants: [names + time zones if needed]
+
+My availability: [time range]
+
+Meeting length: [duration]
+Provide 3–4 suitable time slots and a suggested message I can send."*
+
+C. Weekly Planner & Prioritizer
+
+Prompt:
+*"Help me plan my week. Here are my goals, tasks, and deadlines: [details].
+Organize them into:
+
+Must-Do (urgent + important)
+
+Should-Do (important but not urgent)
+
+Could-Do (optional or flexible)
+Then generate a balanced weekly schedule and suggest productivity tips."*
+
+✉️ 2. Email Drafting Prompts
+
+A. Professional Email Draft
+
+Prompt:
+*"Write a clear, concise professional email based on the following details:
+
+Recipient: [name/role]
+
+Purpose: [e.g., request, update, apology, follow-up]
+
+Key points to include: [list]
+
+Tone: [formal / friendly professional / assertive / polite]
+Also provide a subject line and 3 optional variations."*
+
+B. Polite Follow-Up Email
+
+Prompt:
+"Draft a polite follow-up email regarding: [topic].
+Mention that I’m checking in because: [reason].
+Keep the tone respectful and brief. Include a subject line and a gentle call to action."
+
+C. Email Tone Converter
+
+Prompt:
+"I will paste an email below. Improve it by making it more: [professional/friendly/concise/persuasive].
+Keep the meaning the same.
+Here is the email:
+[paste email]"
